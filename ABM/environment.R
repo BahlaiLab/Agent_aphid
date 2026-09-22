@@ -3,7 +3,7 @@
 update_environment <- function(env, params){
   
   env$day <- env$day + 1
-  env$temperature <-15
+  env$temperature <-10 + 10*sin(pi*env$day/180)
   dd_today <-
     max(0,
         env$temperature -
